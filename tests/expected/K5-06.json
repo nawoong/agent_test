@@ -1,0 +1,32 @@
+{
+ "redirect": {
+  "status": 301,
+  "location": "/search/?q=bread&page=2"
+ },
+ "chain": [
+  [
+   "/search/?q=bread",
+   301
+  ]
+ ],
+ "result": {
+  "lines": [
+   "Search results",
+   "You searched for “bread”",
+   "Bread Bagel",
+   "Bread Black bread",
+   "Blog post: Bread and Circuses",
+   "Blog post: The Great Icelandic Baking Show",
+   "Blog post: The Joy of (Baking) Soda",
+   "Blog post: The Greatest Thing Since Sliced Bread"
+  ],
+  "links": [
+   "/breads/bagel/",
+   "/breads/black-bread/",
+   "/blog/bread-circuses/",
+   "/blog/icelandic-baking/",
+   "/blog/joy-baking-soda/",
+   "/blog/sliced-bread/"
+  ]
+ }
+}

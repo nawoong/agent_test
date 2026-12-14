@@ -1,0 +1,23 @@
+{
+ "lines": [
+  "Search results",
+  "You searched for “bread”",
+  "Bread Bagel",
+  "Bread Black bread",
+  "Bread Bread With Description",
+  "A fine loaf for bread lovers",
+  "Blog post: Bread and Circuses",
+  "Blog post: The Great Icelandic Baking Show",
+  "Blog post: The Joy of (Baking) Soda",
+  "Blog post: The Greatest Thing Since Sliced Bread"
+ ],
+ "links": [
+  "/breads/bagel/",
+  "/breads/black-bread/",
+  "/breads/bread-with-description/",
+  "/blog/bread-circuses/",
+  "/blog/icelandic-baking/",
+  "/blog/joy-baking-soda/",
+  "/blog/sliced-bread/"
+ ]
+}

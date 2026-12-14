@@ -1,0 +1,140 @@
+{
+ "(none)": {
+  "lines": [
+   "Search results",
+   "You searched for “bread”",
+   "Bread Bagel",
+   "Bread Black bread",
+   "Bread Search Bread 1",
+   "Bread Search Bread 2",
+   "Bread Search Bread 3",
+   "Bread Search Bread 4",
+   "Bread Search Bread 5",
+   "Bread Search Bread 6",
+   "Bread Search Bread 7",
+   "Bread Search Bread 8"
+  ],
+  "links": [
+   "/breads/bagel/",
+   "/breads/black-bread/",
+   "/breads/search-bread-1/",
+   "/breads/search-bread-2/",
+   "/breads/search-bread-3/",
+   "/breads/search-bread-4/",
+   "/breads/search-bread-5/",
+   "/breads/search-bread-6/",
+   "/breads/search-bread-7/",
+   "/breads/search-bread-8/"
+  ]
+ },
+ "&page=1": {
+  "lines": [
+   "Search results",
+   "You searched for “bread”",
+   "Bread Bagel",
+   "Bread Black bread",
+   "Bread Search Bread 1",
+   "Bread Search Bread 2",
+   "Bread Search Bread 3",
+   "Bread Search Bread 4",
+   "Bread Search Bread 5",
+   "Bread Search Bread 6",
+   "Bread Search Bread 7",
+   "Bread Search Bread 8"
+  ],
+  "links": [
+   "/breads/bagel/",
+   "/breads/black-bread/",
+   "/breads/search-bread-1/",
+   "/breads/search-bread-2/",
+   "/breads/search-bread-3/",
+   "/breads/search-bread-4/",
+   "/breads/search-bread-5/",
+   "/breads/search-bread-6/",
+   "/breads/search-bread-7/",
+   "/breads/search-bread-8/"
+  ]
+ },
+ "&page=2": {
+  "lines": [
+   "Search results",
+   "You searched for “bread”",
+   "Bread Search Bread 9",
+   "Blog post: Bread and Circuses",
+   "Blog post: The Great Icelandic Baking Show",
+   "Blog post: The Joy of (Baking) Soda",
+   "Blog post: The Greatest Thing Since Sliced Bread"
+  ],
+  "links": [
+   "/breads/search-bread-9/",
+   "/blog/bread-circuses/",
+   "/blog/icelandic-baking/",
+   "/blog/joy-baking-soda/",
+   "/blog/sliced-bread/"
+  ]
+ },
+ "&page=abc": {
+  "lines": [
+   "Search results",
+   "You searched for “bread”",
+   "Bread Bagel",
+   "Bread Black bread",
+   "Bread Search Bread 1",
+   "Bread Search Bread 2",
+   "Bread Search Bread 3",
+   "Bread Search Bread 4",
+   "Bread Search Bread 5",
+   "Bread Search Bread 6",
+   "Bread Search Bread 7",
+   "Bread Search Bread 8"
+  ],
+  "links": [
+   "/breads/bagel/",
+   "/breads/black-bread/",
+   "/breads/search-bread-1/",
+   "/breads/search-bread-2/",
+   "/breads/search-bread-3/",
+   "/breads/search-bread-4/",
+   "/breads/search-bread-5/",
+   "/breads/search-bread-6/",
+   "/breads/search-bread-7/",
+   "/breads/search-bread-8/"
+  ]
+ },
+ "&page=99": {
+  "lines": [
+   "Search results",
+   "You searched for “bread”",
+   "Bread Search Bread 9",
+   "Blog post: Bread and Circuses",
+   "Blog post: The Great Icelandic Baking Show",
+   "Blog post: The Joy of (Baking) Soda",
+   "Blog post: The Greatest Thing Since Sliced Bread"
+  ],
+  "links": [
+   "/breads/search-bread-9/",
+   "/blog/bread-circuses/",
+   "/blog/icelandic-baking/",
+   "/blog/joy-baking-soda/",
+   "/blog/sliced-bread/"
+  ]
+ },
+ "&page=0": {
+  "lines": [
+   "Search results",
+   "You searched for “bread”",
+   "Bread Search Bread 9",
+   "Blog post: Bread and Circuses",
+   "Blog post: The Great Icelandic Baking Show",
+   "Blog post: The Joy of (Baking) Soda",
+   "Blog post: The Greatest Thing Since Sliced Bread"
+  ],
+  "links": [
+   "/breads/search-bread-9/",
+   "/blog/bread-circuses/",
+   "/blog/icelandic-baking/",
+   "/blog/joy-baking-soda/",
+   "/blog/sliced-bread/"
+  ]
+ }
+}

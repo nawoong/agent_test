@@ -1,0 +1,57 @@
+{
+ "lines": [
+  "Blocks Page",
+  "Heading two",
+  "Heading three",
+  "Heading four",
+  "Plain bold text with an outside link and an inside link.",
+  "Caption here - Photo by Someone",
+  "-",
+  "Quoted words",
+  "Mary Berry",
+  "Quote without a name"
+ ],
+ "headings": [
+  {
+   "level": 1,
+   "text": "Blocks Page"
+  },
+  {
+   "level": 2,
+   "text": "Heading two"
+  },
+  {
+   "level": 3,
+   "text": "Heading three"
+  },
+  {
+   "level": 4,
+   "text": "Heading four"
+  }
+ ],
+ "links": [
+  {
+   "text": "an outside link",
+   "href": "https://example.test/out"
+  },
+  {
+   "text": "an inside link",
+   "href": "/about/"
+  }
+ ],
+ "images": [
+  {
+   "stem": "aevar-gudmundsson-selfoss",
+   "width": 600,
+   "height": 600
+  },
+  {
+   "stem": "aevar-gudmundsson-selfoss",
+   "width": 600,
+   "height": 600
+  }
+ ],
+ "iframes": [
+  "https://video.example.test/embed/bakery-1"
+ ]
+}

@@ -1,0 +1,26 @@
+{
+ "/api/v2/pages/": {
+  "status": 200,
+  "keys": [
+   "items",
+   "meta"
+  ],
+  "total": 30
+ },
+ "/api/v2/images/": {
+  "status": 200,
+  "keys": [
+   "items",
+   "meta"
+  ],
+  "total": 37
+ },
+ "/api/v2/documents/": {
+  "status": 200,
+  "keys": [
+   "items",
+   "meta"
+  ],
+  "total": 0
+ }
+}

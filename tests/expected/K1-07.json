@@ -1,0 +1,22 @@
+{
+ "/no-such-page/": {
+  "title": "Wagtail demo bakery",
+  "main": {
+   "lines": [
+    "Page not found",
+    "Sorry, this page could not be found."
+   ],
+   "links": []
+  }
+ },
+ "/blog/wild-yeast/no-child/": {
+  "title": "Wagtail demo bakery",
+  "main": {
+   "lines": [
+    "Page not found",
+    "Sorry, this page could not be found."
+   ],
+   "links": []
+  }
+ }
+}

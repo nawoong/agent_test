@@ -1,0 +1,23 @@
+{
+ "all": [
+  "/blog/icelandic-baking/",
+  "/blog/desserts-benefits/",
+  "/blog/bread-circuses/",
+  "/blog/joy-baking-soda/",
+  "/blog/sliced-bread/",
+  "/blog/wild-yeast/"
+ ],
+ "yeast": [
+  "/blog/wild-yeast/",
+  "/blog/bread-circuses/",
+  "/blog/joy-baking-soda/"
+ ],
+ "fermentation": [
+  "/blog/wild-yeast/",
+  "/blog/icelandic-baking/"
+ ],
+ "grain": [
+  "/blog/icelandic-baking/",
+  "/blog/joy-baking-soda/"
+ ]
+}

@@ -1,0 +1,106 @@
+{
+ "lines": [
+  "Locations",
+  "You can find our fine bakeries in friendly cities all over the world.",
+  "Akranes",
+  "Skagabraut 43, 300 Akranes, Iceland",
+  "Map",
+  "Hof",
+  "Hof 2, Lækjarhús, 785 Öræfi, Iceland",
+  "Map",
+  "Höfn",
+  "Hafnarbraut, 780 Höfn í Hornafirði, Iceland",
+  "Map",
+  "Reykjavik",
+  "Laugavegur 36, 101 Reykjavík, Iceland",
+  "Map",
+  "Selfoss",
+  "Eyravegur, 800 Selfoss, Iceland",
+  "Map",
+  "Vik",
+  "Klettsvegi 1, 870 Vík, Iceland",
+  "Map"
+ ],
+ "links": [
+  {
+   "text": "Akranes",
+   "href": "/locations/akranes/"
+  },
+  {
+   "text": "Map",
+   "href": "https://google.com/maps/?q=64.3214253,-22.0674947"
+  },
+  {
+   "text": "Hof",
+   "href": "/locations/new-york/"
+  },
+  {
+   "text": "Map",
+   "href": "https://google.com/maps/?q=63.9095213,-16.7093877"
+  },
+  {
+   "text": "Höfn",
+   "href": "/locations/hofn/"
+  },
+  {
+   "text": "Map",
+   "href": "https://google.com/maps/?q=64.2518583,-15.2037097"
+  },
+  {
+   "text": "Reykjavik",
+   "href": "/locations/reykjavik/"
+  },
+  {
+   "text": "Map",
+   "href": "https://google.com/maps/?q=64.144018, -21.950953"
+  },
+  {
+   "text": "Selfoss",
+   "href": "/locations/wellington/"
+  },
+  {
+   "text": "Map",
+   "href": "https://google.com/maps/?q=63.9375899, -21.0419085"
+  },
+  {
+   "text": "Vik",
+   "href": "/locations/london/"
+  },
+  {
+   "text": "Map",
+   "href": "https://google.com/maps/?q=63.419061,-19.0064982"
+  }
+ ],
+ "images": [
+  {
+   "stem": "Akranes",
+   "width": 660,
+   "height": 270
+  },
+  {
+   "stem": "hof-cornell-university-filter",
+   "width": 660,
+   "height": 270
+  },
+  {
+   "stem": "Hofn",
+   "width": 660,
+   "height": 270
+  },
+  {
+   "stem": "reykjavik-sverrir-thorolfsson",
+   "width": 660,
+   "height": 270
+  },
+  {
+   "stem": "aevar-gudmundsson-selfoss",
+   "width": 660,
+   "height": 270
+  },
+  {
+   "stem": "vik",
+   "width": 660,
+   "height": 270
+  }
+ ]
+}

@@ -1,0 +1,27 @@
+{
+ "buttons": [
+  {
+   "text": "Toggle navigation",
+   "label": "Mobile menu",
+   "toggle": "collapse",
+   "target": "#main-navigation",
+   "type": "button"
+  }
+ ],
+ "scripts": [
+  "jquery-1.12.4.min.js",
+  "bootstrap.min.js"
+ ],
+ "menu_links": [
+  "Breads",
+  "Locations",
+  "Blog",
+  "Gallery",
+  "Contact Us",
+  "About"
+ ],
+ "static_found": {
+  "js/jquery-1.12.4.min.js": true,
+  "js/bootstrap.min.js": true
+ }
+}

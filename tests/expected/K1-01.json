@@ -1,0 +1,38 @@
+{
+ "/": {
+  "logo": [
+   {
+    "text": "The Wagtail Bakery",
+    "href": "/"
+   }
+  ],
+  "opens": "Wagtail demo bakery Home"
+ },
+ "/blog/": {
+  "logo": [
+   {
+    "text": "The Wagtail Bakery",
+    "href": "/"
+   }
+  ],
+  "opens": "Wagtail demo bakery Home"
+ },
+ "/blog/wild-yeast/": {
+  "logo": [
+   {
+    "text": "The Wagtail Bakery",
+    "href": "/"
+   }
+  ],
+  "opens": "Wagtail demo bakery Home"
+ },
+ "/about/": {
+  "logo": [
+   {
+    "text": "The Wagtail Bakery",
+    "href": "/"
+   }
+  ],
+  "opens": "Wagtail demo bakery Home"
+ }
+}

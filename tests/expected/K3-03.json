@@ -1,0 +1,131 @@
+{
+ "anadama-bread": {
+  "title": "Wagtail demo bakery Anadama",
+  "main": {
+   "lines": [
+    "Anadama",
+    "It is not readily agreed exactly when or where the bread originated, except it existed before 1850 in Rockport, Massachusetts. It is thought to have come from the local fishing community, but it may have come through the Finnish community of local stonecutters.",
+    "Origin",
+    "United States (New England)",
+    "Type",
+    "Yeast bread"
+   ],
+   "links": [],
+   "images": [
+    {
+     "stem": "Anadama_bread_1",
+     "width": 500,
+     "height": 333
+    },
+    {
+     "stem": "Anadama_bread_1",
+     "width": 500,
+     "height": 333
+    }
+   ]
+  }
+ },
+ "anpan": {
+  "title": "Wagtail demo bakery Anpan",
+  "main": {
+   "lines": [
+    "Anpan",
+    "Anpan was first made in 1875, during the Meiji period, by a man called Yasubei Kimura, a samurai who lost his job with the rise of the conscript Imperial Army and the dissolution of the samurai as a social class.",
+    "Origin",
+    "Japan",
+    "Type",
+    "Sweet bun"
+   ],
+   "links": [],
+   "images": [
+    {
+     "stem": "Bean-jam-bunanpankatori-cityjapan",
+     "width": 500,
+     "height": 400
+    },
+    {
+     "stem": "Bean-jam-bunanpankatori-cityjapan",
+     "width": 500,
+     "height": 400
+    }
+   ]
+  }
+ },
+ "bagel": {
+  "title": "Wagtail demo bakery Bagel",
+  "main": {
+   "lines": [
+    "Bagel",
+    "Though the origins of bagels are somewhat obscure, it is known that they were widely consumed in eastern European Jewish communities from the 17th century.",
+    "Origin",
+    "Polish/Ashkenazi Jewish",
+    "Type",
+    "Yeast bread"
+   ],
+   "links": [],
+   "images": [
+    {
+     "stem": "Bagel",
+     "width": 500,
+     "height": 432
+    },
+    {
+     "stem": "Bagel",
+     "width": 500,
+     "height": 432
+    }
+   ]
+  }
+ },
+ "ingredient-loaf": {
+  "title": "Wagtail demo bakery Ingredient Loaf",
+  "main": {
+   "lines": [
+    "Ingredient Loaf",
+    "word1 word2 word3 word4 word5",
+    "Ingredients",
+    "Yeast",
+    "Flour",
+    "Water"
+   ],
+   "links": [],
+   "images": [
+    {
+     "stem": "aevar-gudmundsson-selfoss",
+     "width": 500,
+     "height": 332
+    },
+    {
+     "stem": "aevar-gudmundsson-selfoss",
+     "width": 500,
+     "height": 332
+    }
+   ]
+  }
+ },
+ "plain-loaf": {
+  "title": "Wagtail demo bakery Plain Loaf",
+  "main": {
+   "lines": [
+    "Plain Loaf",
+    "Origin",
+    "United States (New England)",
+    "Type",
+    "Yeast bread"
+   ],
+   "links": [],
+   "images": [
+    {
+     "stem": "aevar-gudmundsson-selfoss",
+     "width": 500,
+     "height": 332
+    },
+    {
+     "stem": "aevar-gudmundsson-selfoss",
+     "width": 500,
+     "height": 332
+    }
+   ]
+  }
+ }
+}

@@ -1,0 +1,131 @@
+{
+ "yeast": {
+  "lines": [
+   "Search results",
+   "You searched for “yeast”",
+   "Blog post: Tracking Wild Yeast"
+  ],
+  "links": [
+   "/blog/wild-yeast/"
+  ]
+ },
+ "Iceland": {
+  "lines": [
+   "Search results",
+   "You searched for “Iceland”",
+   "Location: Hof",
+   "Location: Reykjavik",
+   "Location: Vik",
+   "Location: Selfoss",
+   "Location: Höfn",
+   "Location: Akranes",
+   "Blog post: The Great Icelandic Baking Show"
+  ],
+  "links": [
+   "/locations/new-york/",
+   "/locations/reykjavik/",
+   "/locations/london/",
+   "/locations/wellington/",
+   "/locations/hofn/",
+   "/locations/akranes/",
+   "/blog/icelandic-baking/"
+  ]
+ },
+ "Skagabraut": {
+  "lines": [
+   "Search results",
+   "You searched for “Skagabraut”",
+   "Location: Akranes"
+  ],
+  "links": [
+   "/locations/akranes/"
+  ]
+ },
+ "Anpan": {
+  "lines": [
+   "Search results",
+   "You searched for “Anpan”",
+   "Bread Anpan"
+  ],
+  "links": [
+   "/breads/anpan/"
+  ]
+ },
+ "tiramisu": {
+  "lines": [
+   "Search results",
+   "You searched for “tiramisu”",
+   "Location: Hof",
+   "Location: Reykjavik",
+   "Location: Vik",
+   "Location: Selfoss",
+   "Location: Höfn",
+   "Location: Akranes"
+  ],
+  "links": [
+   "/locations/new-york/",
+   "/locations/reykjavik/",
+   "/locations/london/",
+   "/locations/wellington/",
+   "/locations/hofn/",
+   "/locations/akranes/"
+  ]
+ },
+ "custard": {
+  "lines": [
+   "Search results",
+   "You searched for “custard”",
+   "Blog post: Desserts with Benefits"
+  ],
+  "links": [
+   "/blog/desserts-benefits/"
+  ]
+ },
+ "Nordic": {
+  "lines": [
+   "Search results",
+   "You searched for “Nordic”",
+   "Blog post: The Great Icelandic Baking Show"
+  ],
+  "links": [
+   "/blog/icelandic-baking/"
+  ]
+ },
+ "Wagtail": {
+  "lines": [
+   "Search results",
+   "No results found"
+  ],
+  "links": []
+ },
+ "Gummi": {
+  "lines": [
+   "Search results",
+   "You searched for “Gummi”",
+   "Location: Hof",
+   "Location: Reykjavik",
+   "Location: Vik",
+   "Location: Selfoss",
+   "Location: Höfn",
+   "Location: Akranes"
+  ],
+  "links": [
+   "/locations/new-york/",
+   "/locations/reykjavik/",
+   "/locations/london/",
+   "/locations/wellington/",
+   "/locations/hofn/",
+   "/locations/akranes/"
+  ]
+ },
+ "sourdough": {
+  "lines": [
+   "Search results",
+   "You searched for “sourdough”",
+   "Blog post: The Greatest Thing Since Sliced Bread"
+  ],
+  "links": [
+   "/blog/sliced-bread/"
+  ]
+ }
+}

@@ -1,0 +1,11 @@
+{
+ "title": "Wagtail demo bakery Empty Blog",
+ "main": {
+  "lines": [
+   "Empty Blog",
+   "Nothing here yet.",
+   "Oh, snap. Looks like we were too busy baking to write any blog posts. Sorry."
+  ],
+  "links": []
+ }
+}

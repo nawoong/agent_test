@@ -1,0 +1,699 @@
+{
+ "as_is": {
+  "title": "Wagtail demo bakery Home",
+  "main": {
+   "lines": [
+    "Welcome to the Wagtail Bakery!",
+    "A sample site designed to demonstrate the capabilities of the Wagtail Content Management System.",
+    "Learn more about Wagtail",
+    "Our most excellent bread",
+    "There's a lot that we can say about our bread but frankly we think you need to taste it to believe it. Crafted from lines of Python, Django and the old staples of HTML, CSS and JS we think you'll love what we're baking. With our demonstrations across our fair Island you're never far from a treat. Come visit us whenever you're nearby.",
+    "Breads",
+    "Anadama",
+    "Anpan",
+    "Appam",
+    "Arepa",
+    "Bread is a staple food prepared from a dough of flour and water, usually by baking. Throughout recorded history it has been popular around the world and is one of the oldest artificial foods, having been of importance since the dawn of agriculture.",
+    "Proportions of types of flour and other ingredients vary widely, as do modes of preparation. As a result, types, shapes, sizes, and textures of breads differ around the world. Bread may be leavened by processes such as reliance on naturally occurring sourdough microbes, chemicals, industrially produced yeast, or high-pressure aeration. Some bread is cooked before it can leaven, including for traditional or religious reasons. Non-cereal ingredients such as fruits, nuts and fats may be included. Commercial bread commonly contains additives to improve flavor, texture, color, shelf life, and ease of manufacturing.",
+    "Locations",
+    "Hof",
+    "Pie gingerbread cake caramels chocolate cake tiramisu wafer. Gummi bears chupa chups chocolate. Topping chupa …",
+    "Reykjavik",
+    "Ice cream pie tiramisu carrot cake pie macaroon brownie wafer. Cupcake cookie cotton candy jelly-o …",
+    "Vik",
+    "Chocolate bar tiramisu toffee. Topping pie powder candy canes jujubes liquorice. Apple pie muffin marshmallow …",
+    "Blog",
+    "Tracking Wild Yeast",
+    "Bread and Circuses",
+    "The Great Icelandic Baking Show",
+    "The Joy of (Baking) Soda",
+    "The Greatest Thing Since Sliced Bread",
+    "Desserts with Benefits"
+   ],
+   "links": [
+    {
+     "text": "Learn more about Wagtail",
+     "href": "/about/"
+    },
+    {
+     "text": "",
+     "href": "/breads/anadama-bread/"
+    },
+    {
+     "text": "Anadama",
+     "href": "/breads/anadama-bread/"
+    },
+    {
+     "text": "",
+     "href": "/breads/anpan/"
+    },
+    {
+     "text": "Anpan",
+     "href": "/breads/anpan/"
+    },
+    {
+     "text": "",
+     "href": "/breads/appam-hoppers/"
+    },
+    {
+     "text": "Appam",
+     "href": "/breads/appam-hoppers/"
+    },
+    {
+     "text": "",
+     "href": "/breads/arepa/"
+    },
+    {
+     "text": "Arepa",
+     "href": "/breads/arepa/"
+    },
+    {
+     "text": "staple food",
+     "href": "https://en.wikipedia.org/wiki/Staple_food"
+    },
+    {
+     "text": "dough",
+     "href": "https://en.wikipedia.org/wiki/Dough"
+    },
+    {
+     "text": "flour",
+     "href": "https://en.wikipedia.org/wiki/Flour"
+    },
+    {
+     "text": "water",
+     "href": "https://en.wikipedia.org/wiki/Water"
+    },
+    {
+     "text": "baking",
+     "href": "https://en.wikipedia.org/wiki/Baking"
+    },
+    {
+     "text": "agriculture",
+     "href": "https://en.wikipedia.org/wiki/Agriculture#History"
+    },
+    {
+     "text": "leavened",
+     "href": "https://en.wikipedia.org/wiki/Leaven"
+    },
+    {
+     "text": "sourdough",
+     "href": "https://en.wikipedia.org/wiki/Sourdough"
+    },
+    {
+     "text": "",
+     "href": "/locations/new-york/"
+    },
+    {
+     "text": "Hof",
+     "href": "/locations/new-york/"
+    },
+    {
+     "text": "",
+     "href": "/locations/reykjavik/"
+    },
+    {
+     "text": "Reykjavik",
+     "href": "/locations/reykjavik/"
+    },
+    {
+     "text": "",
+     "href": "/locations/london/"
+    },
+    {
+     "text": "Vik",
+     "href": "/locations/london/"
+    },
+    {
+     "text": "Tracking Wild Yeast",
+     "href": "/blog/wild-yeast/"
+    },
+    {
+     "text": "Bread and Circuses",
+     "href": "/blog/bread-circuses/"
+    },
+    {
+     "text": "The Great Icelandic Baking Show",
+     "href": "/blog/icelandic-baking/"
+    },
+    {
+     "text": "The Joy of (Baking) Soda",
+     "href": "/blog/joy-baking-soda/"
+    },
+    {
+     "text": "The Greatest Thing Since Sliced Bread",
+     "href": "/blog/sliced-bread/"
+    },
+    {
+     "text": "Desserts with Benefits",
+     "href": "/blog/desserts-benefits/"
+    }
+   ],
+   "images": [
+    {
+     "stem": "Breads_1",
+     "width": 200,
+     "height": 200
+    },
+    {
+     "stem": "Anadama_bread_1",
+     "width": 180,
+     "height": 140
+    },
+    {
+     "stem": "Bean-jam-bunanpankatori-cityj",
+     "width": 180,
+     "height": 140
+    },
+    {
+     "stem": "Appam_served_with_Coconut_Mil",
+     "width": 180,
+     "height": 140
+    },
+    {
+     "stem": "Arepa_asada",
+     "width": 180,
+     "height": 140
+    },
+    {
+     "stem": "hof-cornell-university-filter",
+     "width": 430,
+     "height": 210
+    },
+    {
+     "stem": "reykjavik-sverrir-thorolfsson",
+     "width": 430,
+     "height": 210
+    },
+    {
+     "stem": "vik",
+     "width": 430,
+     "height": 210
+    },
+    {
+     "stem": "yeast",
+     "width": 430,
+     "height": 254
+    },
+    {
+     "stem": "Bedouins_making_bread",
+     "width": 430,
+     "height": 254
+    },
+    {
+     "stem": "Olandshvedebrod_6082070226",
+     "width": 430,
+     "height": 254
+    },
+    {
+     "stem": "bakingsoda",
+     "width": 430,
+     "height": 254
+    },
+    {
+     "stem": "sliced",
+     "width": 430,
+     "height": 254
+    },
+    {
+     "stem": "bostoncream",
+     "width": 430,
+     "height": 254
+    }
+   ]
+  }
+ },
+ "cta_without_link": {
+  "lines": [
+   "Welcome to the Wagtail Bakery!",
+   "A sample site designed to demonstrate the capabilities of the Wagtail Content Management System.",
+   "Learn more about Wagtail",
+   "Our most excellent bread",
+   "There's a lot that we can say about our bread but frankly we think you need to taste it to believe it. Crafted from lines of Python, Django and the old staples of HTML, CSS and JS we think you'll love what we're baking. With our demonstrations across our fair Island you're never far from a treat. Come visit us whenever you're nearby.",
+   "Breads",
+   "Anadama",
+   "Anpan",
+   "Appam",
+   "Arepa",
+   "Bread is a staple food prepared from a dough of flour and water, usually by baking. Throughout recorded history it has been popular around the world and is one of the oldest artificial foods, having been of importance since the dawn of agriculture.",
+   "Proportions of types of flour and other ingredients vary widely, as do modes of preparation. As a result, types, shapes, sizes, and textures of breads differ around the world. Bread may be leavened by processes such as reliance on naturally occurring sourdough microbes, chemicals, industrially produced yeast, or high-pressure aeration. Some bread is cooked before it can leaven, including for traditional or religious reasons. Non-cereal ingredients such as fruits, nuts and fats may be included. Commercial bread commonly contains additives to improve flavor, texture, color, shelf life, and ease of manufacturing.",
+   "Locations",
+   "Hof",
+   "Pie gingerbread cake caramels chocolate cake tiramisu wafer. Gummi bears chupa chups chocolate. Topping chupa …",
+   "Reykjavik",
+   "Ice cream pie tiramisu carrot cake pie macaroon brownie wafer. Cupcake cookie cotton candy jelly-o …",
+   "Vik",
+   "Chocolate bar tiramisu toffee. Topping pie powder candy canes jujubes liquorice. Apple pie muffin marshmallow …",
+   "Blog",
+   "Tracking Wild Yeast",
+   "Bread and Circuses",
+   "The Great Icelandic Baking Show",
+   "The Joy of (Baking) Soda",
+   "The Greatest Thing Since Sliced Bread",
+   "Desserts with Benefits"
+  ],
+  "links": [
+   {
+    "text": "",
+    "href": "/breads/anadama-bread/"
+   },
+   {
+    "text": "Anadama",
+    "href": "/breads/anadama-bread/"
+   },
+   {
+    "text": "",
+    "href": "/breads/anpan/"
+   },
+   {
+    "text": "Anpan",
+    "href": "/breads/anpan/"
+   },
+   {
+    "text": "",
+    "href": "/breads/appam-hoppers/"
+   },
+   {
+    "text": "Appam",
+    "href": "/breads/appam-hoppers/"
+   },
+   {
+    "text": "",
+    "href": "/breads/arepa/"
+   },
+   {
+    "text": "Arepa",
+    "href": "/breads/arepa/"
+   },
+   {
+    "text": "staple food",
+    "href": "https://en.wikipedia.org/wiki/Staple_food"
+   },
+   {
+    "text": "dough",
+    "href": "https://en.wikipedia.org/wiki/Dough"
+   },
+   {
+    "text": "flour",
+    "href": "https://en.wikipedia.org/wiki/Flour"
+   },
+   {
+    "text": "water",
+    "href": "https://en.wikipedia.org/wiki/Water"
+   },
+   {
+    "text": "baking",
+    "href": "https://en.wikipedia.org/wiki/Baking"
+   },
+   {
+    "text": "agriculture",
+    "href": "https://en.wikipedia.org/wiki/Agriculture#History"
+   },
+   {
+    "text": "leavened",
+    "href": "https://en.wikipedia.org/wiki/Leaven"
+   },
+   {
+    "text": "sourdough",
+    "href": "https://en.wikipedia.org/wiki/Sourdough"
+   },
+   {
+    "text": "",
+    "href": "/locations/new-york/"
+   },
+   {
+    "text": "Hof",
+    "href": "/locations/new-york/"
+   },
+   {
+    "text": "",
+    "href": "/locations/reykjavik/"
+   },
+   {
+    "text": "Reykjavik",
+    "href": "/locations/reykjavik/"
+   },
+   {
+    "text": "",
+    "href": "/locations/london/"
+   },
+   {
+    "text": "Vik",
+    "href": "/locations/london/"
+   },
+   {
+    "text": "Tracking Wild Yeast",
+    "href": "/blog/wild-yeast/"
+   },
+   {
+    "text": "Bread and Circuses",
+    "href": "/blog/bread-circuses/"
+   },
+   {
+    "text": "The Great Icelandic Baking Show",
+    "href": "/blog/icelandic-baking/"
+   },
+   {
+    "text": "The Joy of (Baking) Soda",
+    "href": "/blog/joy-baking-soda/"
+   },
+   {
+    "text": "The Greatest Thing Since Sliced Bread",
+    "href": "/blog/sliced-bread/"
+   },
+   {
+    "text": "Desserts with Benefits",
+    "href": "/blog/desserts-benefits/"
+   }
+  ]
+ },
+ "no_promo": {
+  "lines": [
+   "Welcome to the Wagtail Bakery!",
+   "A sample site designed to demonstrate the capabilities of the Wagtail Content Management System.",
+   "Learn more about Wagtail",
+   "Breads",
+   "Anadama",
+   "Anpan",
+   "Appam",
+   "Arepa",
+   "Bread is a staple food prepared from a dough of flour and water, usually by baking. Throughout recorded history it has been popular around the world and is one of the oldest artificial foods, having been of importance since the dawn of agriculture.",
+   "Proportions of types of flour and other ingredients vary widely, as do modes of preparation. As a result, types, shapes, sizes, and textures of breads differ around the world. Bread may be leavened by processes such as reliance on naturally occurring sourdough microbes, chemicals, industrially produced yeast, or high-pressure aeration. Some bread is cooked before it can leaven, including for traditional or religious reasons. Non-cereal ingredients such as fruits, nuts and fats may be included. Commercial bread commonly contains additives to improve flavor, texture, color, shelf life, and ease of manufacturing.",
+   "Locations",
+   "Hof",
+   "Pie gingerbread cake caramels chocolate cake tiramisu wafer. Gummi bears chupa chups chocolate. Topping chupa …",
+   "Reykjavik",
+   "Ice cream pie tiramisu carrot cake pie macaroon brownie wafer. Cupcake cookie cotton candy jelly-o …",
+   "Vik",
+   "Chocolate bar tiramisu toffee. Topping pie powder candy canes jujubes liquorice. Apple pie muffin marshmallow …",
+   "Blog",
+   "Tracking Wild Yeast",
+   "Bread and Circuses",
+   "The Great Icelandic Baking Show",
+   "The Joy of (Baking) Soda",
+   "The Greatest Thing Since Sliced Bread",
+   "Desserts with Benefits"
+  ],
+  "links": [
+   {
+    "text": "",
+    "href": "/breads/anadama-bread/"
+   },
+   {
+    "text": "Anadama",
+    "href": "/breads/anadama-bread/"
+   },
+   {
+    "text": "",
+    "href": "/breads/anpan/"
+   },
+   {
+    "text": "Anpan",
+    "href": "/breads/anpan/"
+   },
+   {
+    "text": "",
+    "href": "/breads/appam-hoppers/"
+   },
+   {
+    "text": "Appam",
+    "href": "/breads/appam-hoppers/"
+   },
+   {
+    "text": "",
+    "href": "/breads/arepa/"
+   },
+   {
+    "text": "Arepa",
+    "href": "/breads/arepa/"
+   },
+   {
+    "text": "staple food",
+    "href": "https://en.wikipedia.org/wiki/Staple_food"
+   },
+   {
+    "text": "dough",
+    "href": "https://en.wikipedia.org/wiki/Dough"
+   },
+   {
+    "text": "flour",
+    "href": "https://en.wikipedia.org/wiki/Flour"
+   },
+   {
+    "text": "water",
+    "href": "https://en.wikipedia.org/wiki/Water"
+   },
+   {
+    "text": "baking",
+    "href": "https://en.wikipedia.org/wiki/Baking"
+   },
+   {
+    "text": "agriculture",
+    "href": "https://en.wikipedia.org/wiki/Agriculture#History"
+   },
+   {
+    "text": "leavened",
+    "href": "https://en.wikipedia.org/wiki/Leaven"
+   },
+   {
+    "text": "sourdough",
+    "href": "https://en.wikipedia.org/wiki/Sourdough"
+   },
+   {
+    "text": "",
+    "href": "/locations/new-york/"
+   },
+   {
+    "text": "Hof",
+    "href": "/locations/new-york/"
+   },
+   {
+    "text": "",
+    "href": "/locations/reykjavik/"
+   },
+   {
+    "text": "Reykjavik",
+    "href": "/locations/reykjavik/"
+   },
+   {
+    "text": "",
+    "href": "/locations/london/"
+   },
+   {
+    "text": "Vik",
+    "href": "/locations/london/"
+   },
+   {
+    "text": "Tracking Wild Yeast",
+    "href": "/blog/wild-yeast/"
+   },
+   {
+    "text": "Bread and Circuses",
+    "href": "/blog/bread-circuses/"
+   },
+   {
+    "text": "The Great Icelandic Baking Show",
+    "href": "/blog/icelandic-baking/"
+   },
+   {
+    "text": "The Joy of (Baking) Soda",
+    "href": "/blog/joy-baking-soda/"
+   },
+   {
+    "text": "The Greatest Thing Since Sliced Bread",
+    "href": "/blog/sliced-bread/"
+   },
+   {
+    "text": "Desserts with Benefits",
+    "href": "/blog/desserts-benefits/"
+   }
+  ]
+ },
+ "no_section_2": {
+  "lines": [
+   "Welcome to the Wagtail Bakery!",
+   "A sample site designed to demonstrate the capabilities of the Wagtail Content Management System.",
+   "Learn more about Wagtail",
+   "Breads",
+   "Anadama",
+   "Anpan",
+   "Appam",
+   "Arepa",
+   "Bread is a staple food prepared from a dough of flour and water, usually by baking. Throughout recorded history it has been popular around the world and is one of the oldest artificial foods, having been of importance since the dawn of agriculture.",
+   "Proportions of types of flour and other ingredients vary widely, as do modes of preparation. As a result, types, shapes, sizes, and textures of breads differ around the world. Bread may be leavened by processes such as reliance on naturally occurring sourdough microbes, chemicals, industrially produced yeast, or high-pressure aeration. Some bread is cooked before it can leaven, including for traditional or religious reasons. Non-cereal ingredients such as fruits, nuts and fats may be included. Commercial bread commonly contains additives to improve flavor, texture, color, shelf life, and ease of manufacturing.",
+   "Blog",
+   "Tracking Wild Yeast",
+   "Bread and Circuses",
+   "The Great Icelandic Baking Show",
+   "The Joy of (Baking) Soda",
+   "The Greatest Thing Since Sliced Bread",
+   "Desserts with Benefits"
+  ],
+  "links": [
+   {
+    "text": "",
+    "href": "/breads/anadama-bread/"
+   },
+   {
+    "text": "Anadama",
+    "href": "/breads/anadama-bread/"
+   },
+   {
+    "text": "",
+    "href": "/breads/anpan/"
+   },
+   {
+    "text": "Anpan",
+    "href": "/breads/anpan/"
+   },
+   {
+    "text": "",
+    "href": "/breads/appam-hoppers/"
+   },
+   {
+    "text": "Appam",
+    "href": "/breads/appam-hoppers/"
+   },
+   {
+    "text": "",
+    "href": "/breads/arepa/"
+   },
+   {
+    "text": "Arepa",
+    "href": "/breads/arepa/"
+   },
+   {
+    "text": "staple food",
+    "href": "https://en.wikipedia.org/wiki/Staple_food"
+   },
+   {
+    "text": "dough",
+    "href": "https://en.wikipedia.org/wiki/Dough"
+   },
+   {
+    "text": "flour",
+    "href": "https://en.wikipedia.org/wiki/Flour"
+   },
+   {
+    "text": "water",
+    "href": "https://en.wikipedia.org/wiki/Water"
+   },
+   {
+    "text": "baking",
+    "href": "https://en.wikipedia.org/wiki/Baking"
+   },
+   {
+    "text": "agriculture",
+    "href": "https://en.wikipedia.org/wiki/Agriculture#History"
+   },
+   {
+    "text": "leavened",
+    "href": "https://en.wikipedia.org/wiki/Leaven"
+   },
+   {
+    "text": "sourdough",
+    "href": "https://en.wikipedia.org/wiki/Sourdough"
+   },
+   {
+    "text": "Tracking Wild Yeast",
+    "href": "/blog/wild-yeast/"
+   },
+   {
+    "text": "Bread and Circuses",
+    "href": "/blog/bread-circuses/"
+   },
+   {
+    "text": "The Great Icelandic Baking Show",
+    "href": "/blog/icelandic-baking/"
+   },
+   {
+    "text": "The Joy of (Baking) Soda",
+    "href": "/blog/joy-baking-soda/"
+   },
+   {
+    "text": "The Greatest Thing Since Sliced Bread",
+    "href": "/blog/sliced-bread/"
+   },
+   {
+    "text": "Desserts with Benefits",
+    "href": "/blog/desserts-benefits/"
+   }
+  ]
+ },
+ "no_body": {
+  "lines": [
+   "Welcome to the Wagtail Bakery!",
+   "A sample site designed to demonstrate the capabilities of the Wagtail Content Management System.",
+   "Learn more about Wagtail",
+   "Breads",
+   "Anadama",
+   "Anpan",
+   "Appam",
+   "Arepa",
+   "Blog",
+   "Tracking Wild Yeast",
+   "Bread and Circuses",
+   "The Great Icelandic Baking Show",
+   "The Joy of (Baking) Soda",
+   "The Greatest Thing Since Sliced Bread",
+   "Desserts with Benefits"
+  ],
+  "links": [
+   {
+    "text": "",
+    "href": "/breads/anadama-bread/"
+   },
+   {
+    "text": "Anadama",
+    "href": "/breads/anadama-bread/"
+   },
+   {
+    "text": "",
+    "href": "/breads/anpan/"
+   },
+   {
+    "text": "Anpan",
+    "href": "/breads/anpan/"
+   },
+   {
+    "text": "",
+    "href": "/breads/appam-hoppers/"
+   },
+   {
+    "text": "Appam",
+    "href": "/breads/appam-hoppers/"
+   },
+   {
+    "text": "",
+    "href": "/breads/arepa/"
+   },
+   {
+    "text": "Arepa",
+    "href": "/breads/arepa/"
+   },
+   {
+    "text": "Tracking Wild Yeast",
+    "href": "/blog/wild-yeast/"
+   },
+   {
+    "text": "Bread and Circuses",
+    "href": "/blog/bread-circuses/"
+   },
+   {
+    "text": "The Great Icelandic Baking Show",
+    "href": "/blog/icelandic-baking/"
+   },
+   {
+    "text": "The Joy of (Baking) Soda",
+    "href": "/blog/joy-baking-soda/"
+   },
+   {
+    "text": "The Greatest Thing Since Sliced Bread",
+    "href": "/blog/sliced-bread/"
+   },
+   {
+    "text": "Desserts with Benefits",
+    "href": "/blog/desserts-benefits/"
+   }
+  ]
+ }
+}

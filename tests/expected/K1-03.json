@@ -1,0 +1,155 @@
+{
+ "/": [
+  {
+   "text": "Breads",
+   "href": "/breads/",
+   "depth": 1,
+   "active": false,
+   "toggle": ""
+  },
+  {
+   "text": "Locations",
+   "href": "/locations/",
+   "depth": 1,
+   "active": false,
+   "toggle": ""
+  },
+  {
+   "text": "Blog",
+   "href": "/blog/",
+   "depth": 1,
+   "active": false,
+   "toggle": ""
+  },
+  {
+   "text": "Gallery",
+   "href": "/gallery/",
+   "depth": 1,
+   "active": false,
+   "toggle": ""
+  },
+  {
+   "text": "Contact Us",
+   "href": "/contact-us/",
+   "depth": 1,
+   "active": false,
+   "toggle": ""
+  },
+  {
+   "text": "About",
+   "href": "/about/",
+   "depth": 1,
+   "active": false,
+   "toggle": "dropdown"
+  },
+  {
+   "text": "Team",
+   "href": "/about/team/",
+   "depth": 2,
+   "active": false,
+   "toggle": ""
+  }
+ ],
+ "/about/": [
+  {
+   "text": "Breads",
+   "href": "/breads/",
+   "depth": 1,
+   "active": false,
+   "toggle": ""
+  },
+  {
+   "text": "Locations",
+   "href": "/locations/",
+   "depth": 1,
+   "active": false,
+   "toggle": ""
+  },
+  {
+   "text": "Blog",
+   "href": "/blog/",
+   "depth": 1,
+   "active": false,
+   "toggle": ""
+  },
+  {
+   "text": "Gallery",
+   "href": "/gallery/",
+   "depth": 1,
+   "active": false,
+   "toggle": ""
+  },
+  {
+   "text": "Contact Us",
+   "href": "/contact-us/",
+   "depth": 1,
+   "active": false,
+   "toggle": ""
+  },
+  {
+   "text": "About",
+   "href": "/about/",
+   "depth": 1,
+   "active": true,
+   "toggle": "dropdown"
+  },
+  {
+   "text": "Team",
+   "href": "/about/team/",
+   "depth": 2,
+   "active": false,
+   "toggle": ""
+  }
+ ],
+ "/about/team/": [
+  {
+   "text": "Breads",
+   "href": "/breads/",
+   "depth": 1,
+   "active": false,
+   "toggle": ""
+  },
+  {
+   "text": "Locations",
+   "href": "/locations/",
+   "depth": 1,
+   "active": false,
+   "toggle": ""
+  },
+  {
+   "text": "Blog",
+   "href": "/blog/",
+   "depth": 1,
+   "active": false,
+   "toggle": ""
+  },
+  {
+   "text": "Gallery",
+   "href": "/gallery/",
+   "depth": 1,
+   "active": false,
+   "toggle": ""
+  },
+  {
+   "text": "Contact Us",
+   "href": "/contact-us/",
+   "depth": 1,
+   "active": false,
+   "toggle": ""
+  },
+  {
+   "text": "About",
+   "href": "/about/",
+   "depth": 1,
+   "active": true,
+   "toggle": "dropdown"
+  },
+  {
+   "text": "Team",
+   "href": "/about/team/",
+   "depth": 2,
+   "active": false,
+   "toggle": ""
+  }
+ ]
+}

@@ -1,0 +1,81 @@
+{
+ "search": {
+  "lines": [
+   "Search results",
+   "You searched for “bread”",
+   "Bread Bagel",
+   "Bread Black bread",
+   "Blog post: Bread and Circuses",
+   "Blog post: The Great Icelandic Baking Show",
+   "Blog post: The Joy of (Baking) Soda",
+   "Blog post: The Greatest Thing Since Sliced Bread"
+  ],
+  "links": [
+   "/breads/bagel/",
+   "/breads/black-bread/",
+   "/blog/bread-circuses/",
+   "/blog/icelandic-baking/",
+   "/blog/joy-baking-soda/",
+   "/blog/sliced-bread/"
+  ]
+ },
+ "blog_list": [
+  "/blog/icelandic-baking/",
+  "/blog/desserts-benefits/",
+  "/blog/bread-circuses/",
+  "/blog/joy-baking-soda/",
+  "/blog/sliced-bread/",
+  "/blog/wild-yeast/"
+ ],
+ "bread_list": [
+  "/breads/bolani/",
+  "/breads/black-bread/",
+  "/breads/bhakri/",
+  "/breads/bazin/",
+  "/breads/bammy/",
+  "/breads/baguette-french-stick-french-bread/",
+  "/breads/bagel/",
+  "/breads/arepa/",
+  "/breads/appam-hoppers/",
+  "/breads/anpan/",
+  "/breads/anadama-bread/"
+ ],
+ "location_list": [
+  "/locations/akranes/",
+  "/locations/new-york/",
+  "/locations/hofn/",
+  "/locations/reykjavik/",
+  "/locations/wellington/",
+  "/locations/london/"
+ ],
+ "menu": [
+  "Breads",
+  "Locations",
+  "Blog",
+  "Gallery",
+  "Contact Us",
+  "About"
+ ],
+ "home_featured": [
+  "/breads/anadama-bread/",
+  "/breads/anadama-bread/",
+  "/breads/anpan/",
+  "/breads/anpan/",
+  "/breads/appam-hoppers/",
+  "/breads/appam-hoppers/",
+  "/breads/arepa/",
+  "/breads/arepa/",
+  "/locations/new-york/",
+  "/locations/new-york/",
+  "/locations/reykjavik/",
+  "/locations/reykjavik/",
+  "/locations/london/",
+  "/locations/london/",
+  "/blog/wild-yeast/",
+  "/blog/bread-circuses/",
+  "/blog/icelandic-baking/",
+  "/blog/joy-baking-soda/",
+  "/blog/sliced-bread/",
+  "/blog/desserts-benefits/"
+ ]
+}

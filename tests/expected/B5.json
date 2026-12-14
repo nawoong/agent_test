@@ -1,0 +1,31 @@
+{
+ "bread": {
+  "hrefs": [
+   "/breads/bagel/",
+   "/breads/black-bread/",
+   "/blog/bread-circuses/",
+   "/blog/icelandic-baking/",
+   "/blog/joy-baking-soda/",
+   "/blog/sliced-bread/"
+  ],
+  "is_path_order": true
+ },
+ "Iceland": {
+  "hrefs": [
+   "/locations/new-york/",
+   "/locations/reykjavik/",
+   "/locations/london/",
+   "/locations/wellington/",
+   "/locations/hofn/",
+   "/locations/akranes/",
+   "/blog/icelandic-baking/"
+  ],
+  "is_path_order": true
+ },
+ "yeast": {
+  "hrefs": [
+   "/blog/wild-yeast/"
+  ],
+  "is_path_order": true
+ }
+}

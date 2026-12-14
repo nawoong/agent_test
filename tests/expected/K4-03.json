@@ -1,0 +1,114 @@
+{
+ "MON 12:00": {
+  "new-york": "This location is currently open",
+  "reykjavik": "This location is currently open",
+  "london": "This location is currently open",
+  "wellington": "This location is currently open",
+  "hofn": "This location is currently open",
+  "akranes": "This location is currently open"
+ },
+ "TUE 10:00": {
+  "new-york": "Sorry, this location is currently closed",
+  "reykjavik": "Sorry, this location is currently closed",
+  "london": "Sorry, this location is currently closed",
+  "wellington": "Sorry, this location is currently closed",
+  "hofn": "Sorry, this location is currently closed",
+  "akranes": "Sorry, this location is currently closed"
+ },
+ "WED 02:00": {
+  "new-york": "Sorry, this location is currently closed",
+  "reykjavik": "Sorry, this location is currently closed",
+  "london": "Sorry, this location is currently closed",
+  "wellington": "Sorry, this location is currently closed",
+  "hofn": "Sorry, this location is currently closed",
+  "akranes": "Sorry, this location is currently closed"
+ },
+ "WED 07:59:59": {
+  "new-york": "Sorry, this location is currently closed",
+  "reykjavik": "This location is currently open",
+  "london": "Sorry, this location is currently closed",
+  "wellington": "Sorry, this location is currently closed",
+  "hofn": "This location is currently open",
+  "akranes": "This location is currently open"
+ },
+ "WED 08:00:00": {
+  "new-york": "This location is currently open",
+  "reykjavik": "This location is currently open",
+  "london": "This location is currently open",
+  "wellington": "Sorry, this location is currently closed",
+  "hofn": "This location is currently open",
+  "akranes": "This location is currently open"
+ },
+ "WED 10:00": {
+  "new-york": "This location is currently open",
+  "reykjavik": "This location is currently open",
+  "london": "This location is currently open",
+  "wellington": "This location is currently open",
+  "hofn": "This location is currently open",
+  "akranes": "This location is currently open"
+ },
+ "WED 18:00:00": {
+  "new-york": "This location is currently open",
+  "reykjavik": "This location is currently open",
+  "london": "This location is currently open",
+  "wellington": "This location is currently open",
+  "hofn": "This location is currently open",
+  "akranes": "This location is currently open"
+ },
+ "WED 18:00:01": {
+  "new-york": "This location is currently open",
+  "reykjavik": "Sorry, this location is currently closed",
+  "london": "Sorry, this location is currently closed",
+  "wellington": "Sorry, this location is currently closed",
+  "hofn": "Sorry, this location is currently closed",
+  "akranes": "Sorry, this location is currently closed"
+ },
+ "WED 20:00:00": {
+  "new-york": "This location is currently open",
+  "reykjavik": "Sorry, this location is currently closed",
+  "london": "Sorry, this location is currently closed",
+  "wellington": "Sorry, this location is currently closed",
+  "hofn": "Sorry, this location is currently closed",
+  "akranes": "Sorry, this location is currently closed"
+ },
+ "WED 20:00:01": {
+  "new-york": "Sorry, this location is currently closed",
+  "reykjavik": "Sorry, this location is currently closed",
+  "london": "Sorry, this location is currently closed",
+  "wellington": "Sorry, this location is currently closed",
+  "hofn": "Sorry, this location is currently closed",
+  "akranes": "Sorry, this location is currently closed"
+ },
+ "THU 10:00": {
+  "new-york": "Sorry, this location is currently closed",
+  "reykjavik": "Sorry, this location is currently closed",
+  "london": "Sorry, this location is currently closed",
+  "wellington": "Sorry, this location is currently closed",
+  "hofn": "Sorry, this location is currently closed",
+  "akranes": "Sorry, this location is currently closed"
+ },
+ "FRI 10:00": {
+  "new-york": "This location is currently open",
+  "reykjavik": "This location is currently open",
+  "london": "Sorry, this location is currently closed",
+  "wellington": "This location is currently open",
+  "hofn": "This location is currently open",
+  "akranes": "This location is currently open"
+ },
+ "SAT 10:00": {
+  "new-york": "Sorry, this location is currently closed",
+  "reykjavik": "This location is currently open",
+  "london": "This location is currently open",
+  "wellington": "This location is currently open",
+  "hofn": "This location is currently open",
+  "akranes": "This location is currently open"
+ },
+ "SUN 10:00": {
+  "new-york": "Sorry, this location is currently closed",
+  "reykjavik": "Sorry, this location is currently closed",
+  "london": "This location is currently open",
+  "wellington": "Sorry, this location is currently closed",
+  "hofn": "Sorry, this location is currently closed",
+  "akranes": "Sorry, this location is currently closed"
+ }
+}

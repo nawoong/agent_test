@@ -1,0 +1,30 @@
+{
+ "wagtailimages_image": 37,
+ "wagtailcore_collection": 4,
+ "taggit_tag": 13,
+ "base_people": 4,
+ "breads_country": 25,
+ "breads_breadtype": 18,
+ "breads_breadingredient": 5,
+ "base_footertext": 1,
+ "base_formfield": 5,
+ "locations_locationoperatinghours": 42,
+ "wagtailforms_formsubmission": 1,
+ "wagtailcore_site": 1,
+ "blog_blogpagetag": 12,
+ "blog_blogpeoplerelationship": 8,
+ "pages_by_type": {
+  "base.formpage": 1,
+  "base.gallerypage": 1,
+  "base.homepage": 1,
+  "base.standardpage": 1,
+  "blog.blogindexpage": 1,
+  "blog.blogpage": 6,
+  "breads.breadpage": 11,
+  "breads.breadsindexpage": 1,
+  "locations.locationpage": 6,
+  "locations.locationsindexpage": 1,
+  "wagtailcore.page": 1
+ },
+ "pages_live": 31
+}

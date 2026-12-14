@@ -1,0 +1,30 @@
+{
+ "no_match": {
+  "lines": [
+   "Search results",
+   "No results found"
+  ],
+  "links": []
+ },
+ "no_query": {
+  "lines": [
+   "Search results",
+   "You didn’t search for anything!"
+  ],
+  "links": []
+ },
+ "empty_query": {
+  "lines": [
+   "Search results",
+   "You didn’t search for anything!"
+  ],
+  "links": []
+ },
+ "blank_query": {
+  "status": 500,
+  "lines": [
+   "Internal server error",
+   "Sorry, there seems to be an error. Please try again soon."
+  ]
+ }
+}

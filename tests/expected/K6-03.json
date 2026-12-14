@@ -1,0 +1,21 @@
+{
+ "count_before": 1,
+ "count_after": 2,
+ "new": {
+  "subject": "Hello",
+  "your_name": "Tester",
+  "your_email": "tester@example.com",
+  "purpose": "Question",
+  "body": "Hi there"
+ },
+ "mail": [
+  {
+   "from": "you@example.com",
+   "to": [
+    "us@example.com"
+   ],
+   "subject": "Contact message from Wagtail Demo site",
+   "body": "Subject: Hello\nYour Name: Tester\nYour Email: tester@example.com\nPurpose: Question\nBody: Hi there"
+  }
+ ]
+}

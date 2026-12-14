@@ -1,0 +1,34 @@
+{
+ "banner_links": [
+  {
+   "text": "The Wagtail Bakery",
+   "href": "/"
+  },
+  {
+   "text": "",
+   "href": "#"
+  }
+ ],
+ "controls": [
+  [
+   {
+    "tag": "input",
+    "name": "q",
+    "type": "text",
+    "value": "",
+    "placeholder": "Search the site",
+    "label": "Search the site",
+    "required": false
+   }
+  ]
+ ],
+ "buttons": [
+  {
+   "text": "Toggle navigation",
+   "label": "Mobile menu",
+   "toggle": "collapse",
+   "target": "#main-navigation",
+   "type": "button"
+  }
+ ]
+}

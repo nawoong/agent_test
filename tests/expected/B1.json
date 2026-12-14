@@ -1,0 +1,46 @@
+{
+ "UTC": {
+  "MON 12:00": {
+   "flag-place": "This location is currently open",
+   "new-york": "This location is currently open"
+  },
+  "TUE 10:00": {
+   "flag-place": "Sorry, this location is currently closed",
+   "new-york": "Sorry, this location is currently closed"
+  },
+  "WED 10:00": {
+   "flag-place": "This location is currently open",
+   "new-york": "This location is currently open"
+  },
+  "THU 10:00": {
+   "flag-place": "Sorry, this location is currently closed",
+   "new-york": "Sorry, this location is currently closed"
+  },
+  "SUN 03:00": {
+   "flag-place": "This location is currently open",
+   "new-york": "Sorry, this location is currently closed"
+  }
+ },
+ "Pacific/Auckland": {
+  "MON 12:00": {
+   "flag-place": "This location is currently open",
+   "new-york": "This location is currently open"
+  },
+  "TUE 10:00": {
+   "flag-place": "Sorry, this location is currently closed",
+   "new-york": "Sorry, this location is currently closed"
+  },
+  "WED 10:00": {
+   "flag-place": "This location is currently open",
+   "new-york": "This location is currently open"
+  },
+  "THU 10:00": {
+   "flag-place": "Sorry, this location is currently closed",
+   "new-york": "Sorry, this location is currently closed"
+  },
+  "SUN 03:00": {
+   "flag-place": "This location is currently open",
+   "new-york": "Sorry, this location is currently closed"
+  }
+ }
+}
